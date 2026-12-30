@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prethisha | Portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio for a computer science student with a web development internship. It has an introduction, education, internship, skills, projects and contact sections in a retro pixel computer desktop style with window boxes.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--desk:#ff8fb8;--dot:#e96b9b;--win:#fffdf5;--ink:#231942;--bar:#8ee3d2;--pop:#ffe156;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--desk:#231942;--dot:#4a3a7a;--win:#32265c;--ink:#fff6fb;--bar:#a4376b;--pop:#6b4fd0}}
+:root[data-theme="dark"]{color-scheme:dark;--desk:#231942;--dot:#4a3a7a;--win:#32265c;--ink:#fff6fb;--bar:#a4376b;--pop:#6b4fd0}
+html{scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--desk) radial-gradient(var(--dot) 2px,transparent 2px) 0 0/22px 22px;color:var(--ink);font:1.05rem/1.6 'DM Sans',system-ui,sans-serif}
+h1,h2,h3,nav,.btn{font-family:'Pixelify Sans',monospace;line-height:1.15}
+h1,h2,h3{margin:0}
+.wrap{max-width:44rem;margin:auto;padding:0 1rem}
+nav{display:flex;flex-wrap:wrap;gap:.7rem;padding:1.25rem 0}
+a{color:inherit}
+nav a,.btn{display:inline-block;background:var(--pop);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:.4rem .9rem;text-decoration:none;font-size:1.1rem}
+nav a:active,.btn:active{transform:translate(4px,4px);box-shadow:none}
+a:focus-visible{outline:3px dashed var(--ink);outline-offset:4px}
+header .wrap>div,section{background:var(--win);border:3px solid var(--ink);box-shadow:8px 8px 0 var(--ink);margin:0 0 2rem;padding:0 1.25rem 1.25rem}
+h2,.bar{display:block;background:var(--bar);border-bottom:3px solid var(--ink);margin:0 -1.25rem 1rem;padding:.5rem 1rem;font-size:1.3rem}
+.bar::after,h2::after{content:"\2715";float:right}
+h1{font-size:clamp(2.6rem,13vw,5.5rem);overflow-wrap:anywhere}
+h3{font-size:1.3rem}
+p{margin:.4rem 0 1rem}
+ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+li{background:var(--pop);border:3px solid var(--ink);padding:.3rem .8rem}
+footer{padding:0 1rem 2rem}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<div><span class="bar">welcome.exe</span><h1>Prethisha</h1><p>B.Sc Computer Science student who builds for the web.</p><a class="btn" href="#projects">Open my projects</a></div>
+</div></header>
+<main class="wrap">
+<section id="about"><h2>About</h2><div><p>I’m studying computer science and have completed an internship in web development. I enjoy turning ideas into websites that are clear and easy to use.</p></div></section>
+<section id="experience"><h2>Experience</h2><div>
+<h3>Web development intern</h3><p>Company name, start and end month. Add one or two lines about what you built and what you learned.</p>
+<h3>B.Sc Computer Science</h3><p>College name, year of completion.</p></div></section>
+<section><h2>Skills</h2><div><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive design</li></ul></div></section>
+<section id="projects"><h2>Projects</h2><div>
+<h3>Your first project</h3><p>What it does, the tools you used and a link to it.</p>
+<h3>Your second project</h3><p>What problem it solves and which part you built.</p></div></section>
+<section id="contact"><h2>Contact</h2><div><p>Email: add your email<br>GitHub: add your profile link<br>LinkedIn: add your profile link</p></div></section>
+</main>
+<footer class="wrap">Prethisha’s portfolio</footer>
+</body>
+</html>
